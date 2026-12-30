@@ -1,8 +1,8 @@
 {
-  "version": 10,
-  "sha256": "13852a43d2201b87932810b865c01dbd6b155bb189ae06e15a6290dc8b6309d6",
-  "signature": "ed25519:x8cck2BH73cJTKlilPwJiPd9SxMNWxtjo7WNyGKScTb5GHkVf6nX3sRCzfrbg0Yr7T969hMr8fDf9GMTGYFzCA==",
-  "bytes": 79266,
-  "published_at": "2026-12-30T21:15:26+00:00",
-  "url": "https://raw.githubusercontent.com/dazzlecartsllc/BdResult-config/refs/heads/main/v10.json"
+  "version": 12,
+  "sha256": "ca27f42ee7de8fb2f4555782d767a0c712dbeea966d5969d5920a3397d8f5bcf",
+  "signature": "ed25519:97L/YvndUqrJOTrVU8WYccQ4wN+ru4WN7iX9IaoCqds+F+LK4xj07A3E9U5uv25r88on7xKRJjrWJ3o3krQiAQ==",
+  "bytes": 78412,
+  "published_at": "2026-12-30T21:37:08+00:00",
+  "url": "https://raw.githubusercontent.com/dazzlecartsllc/BdResult-config/refs/heads/main/v12.json"
 }
